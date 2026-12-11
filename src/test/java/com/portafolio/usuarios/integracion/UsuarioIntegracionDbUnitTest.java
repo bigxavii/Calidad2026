@@ -150,7 +150,7 @@ public class UsuarioIntegracionDbUnitTest extends DBTestCase {
     }
 
     public void testActualizarPasswordComparandoXml() throws Exception {
-        usuarioServicio.actualizarPassword(1, "PasswordActualizada9");
+        usuarioServicio.actualizarPassword(1, "PasswordNueva9");
 
         ITable tablaEsperada = leerTablaDesdeXml("actualizar_password.xml");
         ITable tablaActual = leerTablaActualBd();
